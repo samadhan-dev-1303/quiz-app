@@ -1,0 +1,41 @@
+body {
+  background: #f3f4f6;
+  font-family: Arial;
+}
+
+.quiz {
+  width: 350px;
+  margin: 100px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px;
+  width: 100%;
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.option {
+  background: #e5e7eb;
+  padding: 10px;
+  margin: 8px 0;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.option:hover {
+  background: #c7d2fe;
+  transform: scale(1.03);
+}
+
+.quiz h2 {
+  margin-bottom: 15px;
+}
